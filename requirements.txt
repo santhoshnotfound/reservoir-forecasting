@@ -1,0 +1,9 @@
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.9.0
+scikit-learn==1.5.0
+statsmodels==0.14.2
+tensorflow==2.16.1
+pmdarima==2.0.4
+streamlit==1.38.0
+plotly==5.24.0
